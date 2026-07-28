@@ -65,3 +65,6 @@ python3 src/analysis.py
 ```bash
 python3 tests/test_pipeline.py
 ```
+
+## Author
+**Yuva Keerthi**
